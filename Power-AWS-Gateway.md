@@ -7,6 +7,10 @@ Provision EC gateway in AWS environment for power
 
 [Box folder](https://ge.ent.box.com/folder/83160883402)
 
+## Solution Design
+
+![AWS Gateway](/Enterprise-connect/ec-misc-docs/blob/master/docs/AWS_Gateway_RPA_Usecase1.png?raw=true)
+
 ## Steps to create Gateway in AWS environment
 
 - Provision an EC2 instance in VPC with requirements
