@@ -9,7 +9,7 @@ Provision EC gateway in AWS environment for power
 
 ## Solution Design
 
-![AWS Gateway](/Enterprise-connect/ec-misc-docs/blob/master/docs/AWS_Gateway_RPA_Usecase1.png?raw=true)
+[[/images/AWS_Gateway_RPA_Usecase1.png|Solution Design]]
 
 ## Steps to create Gateway in AWS environment
 
