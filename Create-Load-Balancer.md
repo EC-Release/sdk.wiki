@@ -46,3 +46,16 @@ This page describe the steps to create new load balancer and register the target
 [[/images/Create_LoadBalancer/8_Register_Targets.png|Register Targets]]
 
 - Finally review and click on create button to create new load balancer
+
+### Create rule to redirect traffic
+
+- Login into AWS and navigate to EC2
+  - Click on Load Balancers on left navigation
+  - Select the load balcner
+  - Select 'Listeners' tab and click on 'View/edit rules'
+
+[[/images/Create_LoadBalancer/9_Redirect_traffic.png|Create rules]]
+
+- Defined rules for /health and /agent as follows
+
+[[/images/Create_LoadBalancer/10_Redirect_traffic_Create-rule.png|Create rules]]
