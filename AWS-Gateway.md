@@ -1,4 +1,4 @@
-Provision EC gateway in AWS environment for power
+Provision EC gateway in AWS environment
 
 ## AS IS
 
