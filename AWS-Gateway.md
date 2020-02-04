@@ -1,15 +1,16 @@
 Provision EC gateway in AWS environment for power
 
-## Resources
-[Rally](https://rally1.rallydev.com/#/60798192667d/detail/userstory/353294792668)
+## AS IS
 
-[Aha](https://ge-dw.aha.io/features/DTEC-85)
+EC connectivity with predix gateway
 
-[Box folder](https://ge.ent.box.com/folder/83160883402)
+[[/images/EC-Predix-Gateway.png|EC with predix gateway]]
 
-## Solution Design
+## TO BE
 
-[[/images/AWS_Gateway_RPA_Usecase1.png|Solution Design]]
+EC connectivity with aws gateway
+
+[[/images/EC-AWS-Gateway.png|EC with aws gateway]]
 
 ## Steps to create Gateway in AWS environment
 
