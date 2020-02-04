@@ -21,8 +21,7 @@ EC connectivity with aws gateway
     CPU x1
 
     1G Memory
-- [Create load balancer](https://github.com/Enterprise-connect/sdk/wiki/Create-Load-Balancer) in AWS VPC
-- Create rules in Listener for redirecting traffic to EC2 instance
+- [Create load balancer and create rules to redirect traffic to EC2 instance](https://github.com/Enterprise-connect/sdk/wiki/Create-Load-Balancer) in AWS VPC
 - Identify the pretty name for the gateway URL and [create the DNS request]( https://dnsrequest.corporate.ge.com/home ) with load balancer URL
 - [Create SSL request](https://certificates.ge.com/) and get the SSL certificates for gateway URL
 - Deploy gateway in EC2 instance
