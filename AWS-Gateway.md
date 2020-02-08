@@ -1,14 +1,10 @@
 Provision EC gateway in AWS environment
 
-## AS IS
-
-EC connectivity with predix gateway
+## EC connectivity with predix gateway
 
 [[/images/EC-Predix-Gateway.png|EC with predix gateway]]
 
-## TO BE
-
-EC connectivity with aws gateway
+## EC connectivity with aws gateway
 
 [[/images/EC-AWS-Gateway.png|EC with aws gateway]]
 
@@ -106,9 +102,40 @@ Replace _{OS}_ with host OS like _linux/windows/Darwin_
     -hst wss://{Gateway URL}/agent \
     -sst {EC service URL ending with predix.io} \
     -zon {EC service zone} \
-    -rht {Target system host name/ip} -rpt { Target system port} -dbg
+    -rht {Target system host name/ip} -rpt {Target system port} -dbg
     ```
 
+- Below is the alternative way to deploy server agent with yml file
+
+    Download the agent as in gateway step
+
+    server.yml
+
+    ```
+    ec-config:
+      conf:
+        mod: server
+        zon: {EC service zone}
+        grp: {EC subscription group}
+        sst: https://{service-uri}/v1beta
+        hst: wss://{Gateway URL}/agent
+        dbg: true{/false}
+        cid: {UAA client id}
+        csc: {UAA client secret}
+        oa2: {UAA OAUTH2 URL}
+        dur: {duration in secs}
+        aid: {server agent id}
+        rpt: "{Target system port}"
+        rht: {Target system host name/ip}
+        #plg: true
+       cps: 5
+    ```
+
+    Run the below command to start server agent
+
+    ```
+    ./ecagent -cfg server.yml
+    ```
 - Deploy client agent in source environment
 
     Download the agent as in gateway step
@@ -126,6 +153,36 @@ Replace _{OS}_ with host OS like _linux/windows/Darwin_
     -lpt {local port} -dbg
     ```
 
+- Below is the alternative way to deploy client agent with yml file
+
+    Download the agent as in gateway step
+
+    client.yml
+
+    ```
+    ec-config:
+      conf:
+        mod: client
+        zon: {EC service zone}
+        grp: {EC subscription group}
+        sst: https://{service-uri}/v1beta
+        hst: wss://{Gateway URL}/agent
+        dbg: true{/false}
+        cid: {UAA client id}
+        csc: {UAA client secret}
+        oa2: {UAA OAUTH2 URL}
+        dur: {duration in secs}
+        tid: {server agent id}
+        aid: {client agent id}
+        lpt: "{local port}"
+        cps: 5
+    ```
+
+    Run the below command to start client agent
+
+    ```
+    ./ecagent -cfg client.yml
+    ```
 - For VLAN client
 
     Download the VLAN binary as follows – 
