@@ -46,12 +46,6 @@ Replace _{OS}_ with host OS like _linux/windows/Darwin_
         dbg: {true/false}
         tkn: {EC service admin token}
         hst: https://{gateway URL}
-        cps: {Number of gateway instaces}
-      creds:
-        <developer-id>:
-        privateKey: <pvk-base46>
-        publicKey: <pbk-base64>
-        passphrase: <pvk-passphrase-base64>
     ```
 
     Execute below command to run the gateway
@@ -75,8 +69,6 @@ Replace _{OS}_ with host OS like _linux/windows/Darwin_
     _tkn_: EC service admin token
 
     _hst_: Gateway URL. Please note ‘https’ in front of URL and no ‘/agent’ at the end
-
-    _cps_: Number of gateway instances
 
     Other fields not required to change
 
@@ -128,7 +120,6 @@ Replace _{OS}_ with host OS like _linux/windows/Darwin_
         rpt: "{Target system port}"
         rht: {Target system host name/ip}
         #plg: true
-       cps: 5
     ```
 
     Run the below command to start server agent
@@ -175,7 +166,6 @@ Replace _{OS}_ with host OS like _linux/windows/Darwin_
         tid: {server agent id}
         aid: {client agent id}
         lpt: "{local port}"
-        cps: 5
     ```
 
     Run the below command to start client agent
