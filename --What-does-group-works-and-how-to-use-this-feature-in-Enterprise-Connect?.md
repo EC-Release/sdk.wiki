@@ -1,1 +1,0 @@
-Enterprise-Connect had introduced once the concept of "Group" as its part of the security enhancements. Group gives us many advantage especially when EC Ids are being used for multiple resources. For instances, when two servers each represents a different type of database/resources, but 
