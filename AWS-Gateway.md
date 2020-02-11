@@ -18,8 +18,8 @@ Provision EC gateway in AWS environment
 
     1G Memory
 - [Create load balancer and create rules to redirect traffic to EC2 instance](https://github.com/Enterprise-connect/sdk/wiki/Create-Load-Balancer) in AWS VPC
-- Identify the pretty name for the gateway URL and [create the DNS request]( https://dnsrequest.corporate.ge.com/home ) with load balancer URL
-- [Create SSL request](https://certificates.ge.com/) and get the SSL certificates for gateway URL
+- Identify the pretty name for the gateway URL and [create the DNS request]( https://dnsrequest.corporate.ge.com/home ) with load balancer URL. Approximate SLA for the request is about 7 days.
+- [Create SSL request](https://certificates.ge.com/) and get the SSL certificates for gateway URL. Approximate SLA for the request is 2 weeks. Please make sure to enter accurate details when submitting the request. Any changes after submission might delay an additional week or more.
 - Deploy gateway in EC2 instance
 
     Execute below commands to download and install –
