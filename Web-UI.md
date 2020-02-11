@@ -13,7 +13,15 @@
 
 ## How to run
 
-[Please refer to this page to check how to launch the webUI](https://github.com/Enterprise-connect/web-ui/tree/v1.1beta#how-to-run)
+### Using docker
+- Prepare a [run.env](https://github.com/Enterprise-connect/oci/blob/v1.1beta/spec/web-ui/run.env) file
+- From same folder where run.env is placed run following command
+```` 
+docker run -p 17990:17990 -p 17991:17991 --env-file run.env \
+-it enterpriseconnect/webui:v1.1beta
+````
+
+[Check this for more details on running Web UI](https://github.com/Enterprise-connect/web-ui/tree/v1.1beta#how-to-run)
 
 ## How to browse WebUI
 
