@@ -28,7 +28,7 @@ This tutorial presumed that you have installed the [Cloud Foundry CLI](https://g
       "admin-token": "YWRtaW46OUVEMTkxdEBJMTMxOTY3YjgtOWQ4My00ZmRhLWFkNjAtNDU0ZDNjNjFiMWY1"
      },
      "service-uri": "https://131967b8-9d83-4fda-ad60-454d3c61b1f5.run.aws-usw02-pr.ice.predix.io",
-     "usage-doc": "https://github.com/Enterprise-connect/ec-sdk/wiki",
+     "usage-doc": "https://github.com/Enterprise-connect/sdk/wiki",
      "zone": {
       "http-header-name": "Predix-Zone-Id",
       "http-header-value": "131967b8-9d83-4fda-ad60-454d3c61b1f5",
@@ -51,6 +51,6 @@ This tutorial presumed that you have installed the [Cloud Foundry CLI](https://g
 - [Add the EC scope to UAA](https://docs.cloudfoundry.org/adminguide/uaa-user-management.html)
 
 #### What are the EC Service APIs?
-- [EC APIs quick review](https://github.com/Enterprise-connect/ec-sdk/wiki/EC-Service-APIs)
+- [EC APIs quick review](https://github.com/Enterprise-connect/sdk/wiki/EC-Service-APIs)
 
-Until now, you should have a EC service handy, we may begin [deploying the EC Agent](https://github.com/Enterprise-connect/ec-sdk/wiki/EC-Agent)
+Until now, you should have a EC service handy, we may begin [deploying the EC Agent](https://github.com/Enterprise-connect/sdk/wiki/EC-Agent)

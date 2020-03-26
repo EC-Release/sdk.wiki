@@ -12,11 +12,11 @@ Whilst some of the case studies are still being developed for EC, EC's commissio
 
 ## What's the EC Agent?
 
-Born in GE Global Research Centre, with `Software-Define-Network` as the design principle, EC Agent is a Four-way three-mode reach-in/out cluster-able software switch, and a powerful network connectivity service/library/tool. The Agent is designed as a network layer in addition to any TCP-based application. [See Agent](https://github.com/Enterprise-connect/ec-sdk/wiki/EC-Agent)
+Born in GE Global Research Centre, with `Software-Define-Network` as the design principle, EC Agent is a Four-way three-mode reach-in/out cluster-able software switch, and a powerful network connectivity service/library/tool. The Agent is designed as a network layer in addition to any TCP-based application. [See Agent](https://github.com/Enterprise-connect/sdk/wiki/EC-Agent)
 
 ## What's the EC Service? Where to find?
 
-Every EC Agent requires a EC Service to advance the usage experience. E.g. reporting, account managing, digital certificate. [See EC-Service](https://github.com/Enterprise-connect/ec-sdk/wiki/EC-Service)
+Every EC Agent requires a EC Service to advance the usage experience. E.g. reporting, account managing, digital certificate. [See EC-Service](https://github.com/Enterprise-connect/sdk/wiki/EC-Service)
 
 ## Is EC secure?
 
@@ -38,4 +38,4 @@ The SDK contains the EC Agent in the form of binaries, distribution packages, li
 
 Developers, computing service providers, and/or ISVs.
 
-Sounds exciting? [let's get it started!](https://github.com/Enterprise-connect/ec-sdk/wiki/EC-Service)
+Sounds exciting? [let's get it started!](https://github.com/Enterprise-connect/sdk/wiki/EC-Service)

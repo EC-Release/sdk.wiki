@@ -18,7 +18,7 @@
 * [More](#more)
 
 ## Introduction
-You're here because that you might've completed the EC service deployment, and are ready to launch the powerful tool. The EC Agent holds the core functionalities and plays a key role of the overall data flow/connectivity. I would recommend to [clone the sdk](https://github.com/Enterprise-connect/ec-sdk) and have a glance at the [Agent CLI options](https://github.com/Enterprise-connect/ec-sdk/blob/master/README_ecagent.md) if this were your very first experience with the Agent.
+You're here because that you might've completed the EC service deployment, and are ready to launch the powerful tool. The EC Agent holds the core functionalities and plays a key role of the overall data flow/connectivity. I would recommend to [clone the sdk](https://github.com/Enterprise-connect/sdk) and have a glance at the [Agent CLI options](https://github.com/Enterprise-connect/sdk/blob/master/README_ecagent.md) if this were your very first experience with the Agent.
 
 ## Design Concept
 ![Moderator](/Enterprise-connect/ec-misc-docs/blob/master/docs/moderator-session.png?raw=true)
@@ -47,13 +47,13 @@ The "Group" is one major security feature of EC. The group configuration helps u
 ![alt tag](/Enterprise-connect/ec-misc-docs/raw/master/docs/EC-LB-Self.png)
 
 ### Deployment (Agent in binary)
-#### Usage scenario one- [Four-way Bi-directional Virtual Connectivity](https://github.com/Enterprise-connect/ec-sdk/wiki/Four-way-Connectivity)
+#### Usage scenario one- [Four-way Bi-directional Virtual Connectivity](https://github.com/Enterprise-connect/sdk/wiki/Four-way-Connectivity)
 ![alt tag](/Enterprise-connect/ec-misc-docs/raw/master/docs/Agent_3way.png)
 
-#### Usage scenario two- [Simulating Client-via-Gateway Two-way Bi-directional Virtual Connectivity](https://github.com/Enterprise-connect/ec-sdk/wiki/Two-way-Reach-In-Simulation)
+#### Usage scenario two- [Simulating Client-via-Gateway Two-way Bi-directional Virtual Connectivity](https://github.com/Enterprise-connect/sdk/wiki/Two-way-Reach-In-Simulation)
 ![alt tag](/Enterprise-connect/ec-misc-docs/raw/master/docs/Agent_2way_gs.png)
 
-#### Usage scenario three- [Simulating Server-via-Gateway Two-way Bi-directional Virtual Connectivity](https://github.com/Enterprise-connect/ec-sdk/wiki/Two-way-Reach-Back-Simulation)
+#### Usage scenario three- [Simulating Server-via-Gateway Two-way Bi-directional Virtual Connectivity](https://github.com/Enterprise-connect/sdk/wiki/Two-way-Reach-Back-Simulation)
 ![alt tag](/Enterprise-connect/ec-misc-docs/raw/master/docs/Agent_2way_gc.png)
 
 ### Software Process (Agent in shared library)
@@ -71,6 +71,6 @@ The above diagrams should cover most use cases in general. However, you may sing
 ## More
 Next, let's go through some use cases for the agent deployment-
 
-- [Four-way Connectivity](https://github.com/Enterprise-connect/ec-sdk/wiki/Four-way-Connectivity)
-- [Simulating Two-way Reach-back](https://github.com/Enterprise-connect/ec-sdk/wiki/Two-way-Reach-Back-Simulation)
-- [Simulating Two-way Reach-in](https://github.com/Enterprise-connect/ec-sdk/wiki/Setup-the-EC-Agent)
+- [Four-way Connectivity](https://github.com/Enterprise-connect/sdk/wiki/Four-way-Connectivity)
+- [Simulating Two-way Reach-back](https://github.com/Enterprise-connect/sdk/wiki/Two-way-Reach-Back-Simulation)
+- [Simulating Two-way Reach-in](https://github.com/Enterprise-connect/sdk/wiki/Setup-the-EC-Agent)

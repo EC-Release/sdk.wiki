@@ -29,12 +29,12 @@ EC service is being endorsed by the GE security team and is on-track moving towa
 ## Deployment with Cloud Foundry
 ### For Internal Users
 1. Review [Internal Misc Docs](https://devcloud.swcoe.ge.com/devspace/pages/viewpage.action?pageId=1102536493).
-2. [Setup your own Single-Tenant EC Service](https://github.com/Enterprise-connect/ec-sdk/wiki/Create-EC-Service).
+2. [Setup your own Single-Tenant EC Service](https://github.com/Enterprise-connect/sdk/wiki/Create-EC-Service).
 
 ### For External Users
 1. [Create a CF account](https://www.predix.io/registration/).
 2. [Create an OAuth2 Instance. See Predix.io UAA](https://www.predix.io/docs/?b=#Q0CoIStl).
-3. [Setup your own Single-Tenant EC Service](https://github.com/Enterprise-connect/ec-sdk/wiki/Create-EC-Service).
+3. [Setup your own Single-Tenant EC Service](https://github.com/Enterprise-connect/sdk/wiki/Create-EC-Service).
 
 ## Next Step
-- [Deploy the EC Agent](https://github.com/Enterprise-connect/ec-sdk/wiki/EC-Agent).
+- [Deploy the EC Agent](https://github.com/Enterprise-connect/sdk/wiki/EC-Agent).

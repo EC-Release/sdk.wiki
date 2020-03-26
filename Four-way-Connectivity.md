@@ -1,15 +1,15 @@
 ## Introduction
-Okay up 'til now, we've been poking through some tedious charts and have some knowledge in terms of how the EC Agent works. Let's put the [Network (Agent in Binary) architecture](https://github.com/Enterprise-connect/ec-sdk/wiki/EC-Agent#network-agent-in-binary) into some actions.
+Okay up 'til now, we've been poking through some tedious charts and have some knowledge in terms of how the EC Agent works. Let's put the [Network (Agent in Binary) architecture](https://github.com/Enterprise-connect/sdk/wiki/EC-Agent#network-agent-in-binary) into some actions.
 
-### [Four-way Bi-directional Virtual Connectivity](https://github.com/Enterprise-connect/ec-sdk/wiki/EC-Agent#usage-scenario-one--Four-way-bi-directional-virtual-connectivity)
-In this exercise, I used my machine as the Agent client/server as two separate processes, and deployed the Agent as the Gateway mode with an existing [EC service](https://github.com/Enterprise-connect/ec-sdk/wiki/EC-Service) into a Cloud Foundry instance hosted by the GE Digital..
+### [Four-way Bi-directional Virtual Connectivity](https://github.com/Enterprise-connect/sdk/wiki/EC-Agent#usage-scenario-one--Four-way-bi-directional-virtual-connectivity)
+In this exercise, I used my machine as the Agent client/server as two separate processes, and deployed the Agent as the Gateway mode with an existing [EC service](https://github.com/Enterprise-connect/sdk/wiki/EC-Service) into a Cloud Foundry instance hosted by the GE Digital..
 
 #### Requirement
 1. A local computer.
-2. An EC Service [EC service](https://github.com/Enterprise-connect/ec-sdk/wiki/EC-Service)
+2. An EC Service [EC service](https://github.com/Enterprise-connect/sdk/wiki/EC-Service)
 3. A Cloud Foundry account. [predix.io](https://www.predix.io/registration/) in my case.
 4. The [CF CLI](https://github.com/cloudfoundry/cli).
-5. The [EC Agent artifact](https://github.com/Enterprise-connect/ec-sdk/tree/master/bin) 
+5. The [EC Agent artifact](https://github.com/Enterprise-connect/sdk/tree/master/bin) 
 
 And here's my setting look like-
 

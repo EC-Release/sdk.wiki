@@ -1,16 +1,16 @@
 ## Instruction
 This scenario is probably by far the most popular usage amongst those PaaS/SaaS developers. Cloud Foundry as the default does not expose any built-in services to the public. Reasons aside, as a developer, I need a quickest way to access the Built-in services, such as the Redis, Postgres, for the purpose of debugging, or staged tests. EC Agent works like a mobile router, you may deploy it in 10-15 mins and gain the access to any type of platform, in this case, Reach-back in the Cloud Foundry. 
 
-### [Simulating Two-way Bi-directional Virtual Connectivity](https://github.com/Enterprise-connect/ec-sdk/wiki/EC-Agent#usage-scenario-three--simulating-server-via-gateway-two-way-bi-directional-virtual-connectivity)
+### [Simulating Two-way Bi-directional Virtual Connectivity](https://github.com/Enterprise-connect/sdk/wiki/EC-Agent#usage-scenario-three--simulating-server-via-gateway-two-way-bi-directional-virtual-connectivity)
 This technique is widely adopted in the container-based platform, e.g. Google Cloud, you may be given only one url for your stand-alone application but inside the container, you could run as many processes as you wish and no one won't even bother to ask why. I guess it serves the sole purpose of the pricing model, that's, the more memory being used, the costlier to customers like me.
 
 #### Requirement
 1. A local computer.
-2. An EC Service [EC service](https://github.com/Enterprise-connect/ec-sdk/wiki/EC-Service)
+2. An EC Service [EC service](https://github.com/Enterprise-connect/sdk/wiki/EC-Service)
 3. A PostgresSQL Service Instance in Cloud Foundry.
 4. A Cloud Foundry account. [predix.io](https://www.predix.io/registration/) in my case.
 5. The [CF CLI](https://github.com/cloudfoundry/cli).
-6. The [EC Agent artifact](https://github.com/Enterprise-connect/ec-sdk/tree/master/bin) 
+6. The [EC Agent artifact](https://github.com/Enterprise-connect/sdk/tree/master/bin) 
 
 And here's my setting would look like-
 

@@ -1,16 +1,16 @@
 ##Instruction
 Supposedly I have a network resource sitting behind a NAT/Firewall, from what I've learnt since those good old days when Windows 3.1/OS2 is still an irreplaceable high-tech mojo, the good and secure approach to accessing it from the public and/or another NAT network, is to establish an IPSec tunnel, which's broadly available in those low-end cheap-brand routers, but we're in the era of the Cloud Computing business, it's all about the efficiency and of course, the cost- how are we making our applications consume a network resource without compromising any existing hardware configurations, and/or buzzing around the corporate IT staffs just to make a minor change to say, IPChain, Routing tables, HAProxy blah and blah? Fortunately, we have invented EC.
 
-###[Simulating Two-way Bi-directional Virtual Connectivity](https://github.com/Enterprise-connect/ec-sdk/wiki/EC-Agent#usage-scenario-three--simulating-server-via-gateway-two-way-bi-directional-virtual-connectivity)
+###[Simulating Two-way Bi-directional Virtual Connectivity](https://github.com/Enterprise-connect/sdk/wiki/EC-Agent#usage-scenario-three--simulating-server-via-gateway-two-way-bi-directional-virtual-connectivity)
 
 
 ####Requirement
 1. An app, in an onprem network. I deployed it into a Cloud Foundry Bosh-Lite vm on my computer.
-2. An EC Service [EC service](https://github.com/Enterprise-connect/ec-sdk/wiki/EC-Service). No service no go.
+2. An EC Service [EC service](https://github.com/Enterprise-connect/sdk/wiki/EC-Service). No service no go.
 3. A Onprem MySQL database on an office computer.
 4. A Cloud Foundry account. [predix.io](https://www.predix.io/registration/) in my case.
 5. The [CF CLI](https://github.com/cloudfoundry/cli).
-6. The [EC Agent artifact](https://github.com/Enterprise-connect/ec-sdk/tree/master/bin) 
+6. The [EC Agent artifact](https://github.com/Enterprise-connect/sdk/tree/master/bin) 
 
 *In a public Cloud*
 
@@ -47,4 +47,4 @@ $\>./ecagent_linux_sys -mod server -aid 191001 -hst wss://ec-chia-app-7.run.aws-
 -dur 300 -dbg
 ```
 The `-rht` should be replaced with any onprem hostname, as long as it can be reached by the server agent.
-This usage scenario is quite similar to the [Three-way Connectivity which was introduced earlier](https://github.com/Enterprise-connect/ec-sdk/wiki/Three-way-Connectivity), except it's a Reach-in connectivity with a Springboot app.
+This usage scenario is quite similar to the [Three-way Connectivity which was introduced earlier](https://github.com/Enterprise-connect/sdk/wiki/Three-way-Connectivity), except it's a Reach-in connectivity with a Springboot app.
