@@ -36,5 +36,9 @@ EC service is being endorsed by the GE security team and is on-track moving towa
 2. [Create an OAuth2 Instance. See Predix.io UAA](https://www.predix.io/docs/?b=#Q0CoIStl).
 3. [Setup your own Single-Tenant EC Service](https://github.com/Enterprise-connect/sdk/wiki/Create-EC-Service).
 
+## Deployment with AWS
+1. Create EC Service in CF as above.
+2. [Setup AWS environment and deploy gateway](https://github.com/Enterprise-connect/sdk/wiki/AWS-Gateway)
+
 ## Next Step
 - [Deploy the EC Agent](https://github.com/Enterprise-connect/sdk/wiki/EC-Agent).
