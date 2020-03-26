@@ -14,11 +14,11 @@
 - [**Usage**](https://github.build.ge.com/Enterprise-Connect/ec-agent-evolution/blob/beta/README.md)
 
 **EC Gateway Deployment**
-- [CF Deployment](https://github.com/Enterprise-connect/sdk/wiki/EC-Service#deployment-with-cloud-foundry)
-- [AWS Deployment](https://github.com/Enterprise-connect/sdk/wiki/AWS-Gateway)
+- [**CF Deployment**](https://github.com/Enterprise-connect/sdk/wiki/EC-Service#deployment-with-cloud-foundry)
+- [**AWS Deployment**](https://github.com/Enterprise-connect/sdk/wiki/AWS-Gateway)
 
 **EC WebUI**
-- [WebUI](https://github.com/Enterprise-connect/sdk/wiki/Web-UI)
+- [**WebUI**](https://github.com/Enterprise-connect/sdk/wiki/Web-UI)
 
 **Development**
 - APIs
