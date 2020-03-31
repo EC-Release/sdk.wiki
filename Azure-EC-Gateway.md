@@ -1,0 +1,1 @@
+Steps to create EC Gateway in Azure environment
