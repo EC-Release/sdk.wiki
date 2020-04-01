@@ -44,11 +44,34 @@ ec-config:
 ./webui_{OS}_sys -cfg webui.yml
 ````
 - The Oauth2 should be running in the background
-(Command to launch Oauth2-
+- Oauth2.yml
+````
+ec-config:
+  conf:
+    mod: oauth2
+    apt: ":17991"
+    dbg: true
+    tls: false
+  cred:
+    privateKey: <private-key>
+    publicCrt: <public-cert>
+  authGroup:
+  - validation: sha
+    isOwner: true
+    privateKey: <private-key>
+    publicCrt: <public-cert>
+    description: "Cert description"
+````
+- Command to launch oauth2 with agent
+````
+./agent_{OS}_sys -cfg oauth2.yml
+````
+
+- Command to launch Oauth2 with docker
 ````
 docker run -p 17991:17991 -v $(pwd)/oauth2.yml:/root/oauth2.yml -d enterpriseconnect/agent:v1.1beta ./agent -cfg oauth2.yml
 ````
-)
+
 - Access the webui on URL - http://localhost:17990/v1.1beta/ec
 
 ## Deploying on EC2
