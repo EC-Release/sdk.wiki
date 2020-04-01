@@ -13,20 +13,70 @@
 
 ## How to run
 
-### Using docker
-- Prepare a [run.env](https://github.com/Enterprise-connect/oci/blob/v1.1beta/spec/web-ui/run.env) file
-- From same folder where run.env is placed run following command
-```` 
-docker run -p 17990:17990 -p 17991:17991 --env-file run.env \
--it enterpriseconnect/webui:v1.1beta
+## Deploying Locally
+- Clone [webui repository](https://github.com/Enterprise-connect/web-ui.git) from github.
 ````
+git clone https://github.com/Enterprise-connect/web-ui.git
+````
+- Download [webui binary](https://github.com/Enterprise-connect/sdk/tree/v1.1beta/dist/webui)
+````
+curl https://raw.githubusercontent.com/Enterprise-connect/sdk/v1.1beta/dist/webui/webui_linux_sys.tar.gz  -o webui_linux_sys.tar.gz
+````
+- Extract the binary in webui folder
+- Create webui.yml file
+````
+ec-config:
+  conf:
+    mod: api
+    app: ec
+    apt: ":17990"
+    dbg: true
+    tls: false
+    oa2: <oauth2 url>
+    cid: <developer id>
+  #available in oauth2, api, and x:gateway for TLS purpose. ceredential can be used in both cred, and authGroup segments
+  # cred:
+  #   privateKey: <private-key>
+  #   publicCrt: <public-cert>
+````
+- Launch webui command
+````
+./webui_{OS}_sys -cfg webui.yml
+````
+- The Oauth2 should be running in the background
+(Command to launch Oauth2-
+````
+docker run -p 17991:17991 -v $(pwd)/oauth2.yml:/root/oauth2.yml -d enterpriseconnect/agent:v1.1beta ./agent -cfg oauth2.yml
+````
+)
+- Access the webui on URL - http://localhost:17990/v1.1beta/ec
 
-[Check this for more details on running Web UI](https://github.com/Enterprise-connect/web-ui/tree/v1.1beta#how-to-run)
+## Deploying on EC2
+
+- Create a micro EC2 instance with docker installed in it
+- [Create load balancer and target group](https://github.com/Enterprise-connect/sdk/wiki/Create-Load-Balancer) 
+- Add rules for '/v1.1beta/*' to access webui
+- Open ports 17990-17993 in the security group
+- Once configuration is done use following command to launch webui
+````
+docker run -d -p 17993:17993 -v $(pwd)/webui.yml:/build/webui.yml enterpriseconnect/webui:v1.1beta ./webui -cfg webui.yml 
+````
+- Once the docker container is up and running access the webui by URL - 
+  http(s)://elb-url/v1.1beta/ec 
+ 
+
+### Using docker
+- Prepare webui.yml file as shown above
+- From same folder where webui.yml is placed run following command
+```` 
+docker run -it -p 17993:17993 -v $(pwd)/webui.yml:/build/webui.yml enterpriseconnect/webui:v1.1beta ./webui -cfg webui.yml 
+````
 
 ## How to browse WebUI
 
 - Goto your browser.
-- Open link http://localhost:17990/ec
+- Open link http://localhost:17990/ec in case of running locally
+- For accessing webUI deployed on EC2 use http(s)://elb-url/v1.1beta/ec 
 
 [[/images/login_page.png|Login Page]]
 
