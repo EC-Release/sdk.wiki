@@ -80,6 +80,7 @@ docker run -p 17991:17991 -v $(pwd)/oauth2.yml:/root/oauth2.yml -d enterprisecon
 - [Create load balancer and target group](https://github.com/Enterprise-connect/sdk/wiki/Create-Load-Balancer) 
 - Add rules for '/v1.1beta/*' to access webui
 - Open ports 17990-17993 in the security group
+- Launch Oauth2 on EC2
 - Once configuration is done use following command to launch webui
 ````
 docker run -d -p 17993:17993 -v $(pwd)/webui.yml:/build/webui.yml enterpriseconnect/webui:v1.1beta ./webui -cfg webui.yml 
