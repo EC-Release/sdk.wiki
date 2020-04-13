@@ -69,7 +69,9 @@ ec-config:
 
 - Command to launch Oauth2 with docker
 ````
-docker run -p 17991:17991 -v $(pwd)/oauth2.yml:/root/oauth2.yml -d enterpriseconnect/agent:v1.1beta ./agent -cfg oauth2.yml
+docker run -d -p 17991:17991 -v $(pwd)/agent_linux_sys:/build/agent \
+-v $(pwd)/oauth2.yml:/build/oauth2.yml \
+-v /home/ec/.ec:/root/.ec enterpriseconnect/webui:v1.1beta ./agent -cfg oauth2.yml
 ````
 
 - Access the webui on URL - http://localhost:17990/v1.1beta/ec
@@ -83,7 +85,13 @@ docker run -p 17991:17991 -v $(pwd)/oauth2.yml:/root/oauth2.yml -d enterprisecon
 - Launch Oauth2 on EC2
 - Once configuration is done use following command to launch webui
 ````
-docker run -d -p 17993:17993 -v $(pwd)/webui.yml:/build/webui.yml enterpriseconnect/webui:v1.1beta ./webui -cfg webui.yml 
+docker run -it -p 17993:17993 -v $(pwd)/webui.yml:/build/webui.yml \
+-v /home/ec/.ec:/root/.ec enterpriseconnect/webui:v1.1beta ./webui -cfg webui.yml 
+````
+Input password and terminate docker and again run with following command.
+````
+docker run -d -p 17993:17993 -v $(pwd)/webui.yml:/build/webui.yml \
+-v /home/ec/.ec:/root/.ec enterpriseconnect/webui:v1.1beta ./webui -cfg webui.yml
 ````
 - Once the docker container is up and running access the webui by URL - 
   http(s)://elb-url/v1.1beta/ec 
@@ -92,8 +100,14 @@ docker run -d -p 17993:17993 -v $(pwd)/webui.yml:/build/webui.yml enterpriseconn
 ### Using docker
 - Prepare webui.yml file as shown above
 - From same folder where webui.yml is placed run following command
-```` 
-docker run -it -p 17993:17993 -v $(pwd)/webui.yml:/build/webui.yml enterpriseconnect/webui:v1.1beta ./webui -cfg webui.yml 
+````
+docker run -it -p 17993:17993 -v $(pwd)/webui.yml:/build/webui.yml \
+-v /home/ec/.ec:/root/.ec enterpriseconnect/webui:v1.1beta ./webui -cfg webui.yml 
+````
+Input password and terminate docker and again run with following command.
+````
+docker run -d -p 17993:17993 -v $(pwd)/webui.yml:/build/webui.yml \
+-v /home/ec/.ec:/root/.ec enterpriseconnect/webui:v1.1beta ./webui -cfg webui.yml
 ````
 
 ## How to browse WebUI
