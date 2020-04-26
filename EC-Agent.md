@@ -74,3 +74,5 @@ Next, let's go through some use cases for the agent deployment-
 - [Four-way Connectivity](https://github.com/Enterprise-connect/sdk/wiki/Four-way-Connectivity)
 - [Simulating Two-way Reach-back](https://github.com/Enterprise-connect/sdk/wiki/Two-way-Reach-Back-Simulation)
 - [Simulating Two-way Reach-in](https://github.com/Enterprise-connect/sdk/wiki/Setup-the-EC-Agent)
+
+Revision: authored by A. Yasuda.
