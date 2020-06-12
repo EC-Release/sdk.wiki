@@ -10,7 +10,11 @@ Born in GE Global Research lab, with `Software-Define-Network` as the design pri
 
 The traditional modes (client, server, gateway) in [current production release](https://github.com/Enterprise-connect/sdk/releases/tag/v1.hokkaido.212) employ a managed service for billing purpose. [See EC-Service](https://github.com/Enterprise-connect/sdk/wiki/EC-Service)
 
-## Features highlights
+## What in the SDK?
+
+The SDK contains the EC Agent in the form of binaries, distribution packages, libraries. Its examples available currently in Java, Python, and nodejs. The research team is actively working towards opensource for further the industrial adoption.
+
+## Some Feature in highlights
 
 - Group validation.
 - Auto-Refresh OAuth2 Token validation.
@@ -18,7 +22,3 @@ The traditional modes (client, server, gateway) in [current production release](
 - Two-way TLS/SSL Certificate verification.
 - Spoof-free service verification.
 - Single-tenant.
-
-## What in the SDK?
-
-The SDK contains the EC Agent in the form of binaries, distribution packages, libraries. Its examples available currently in Java, Python, and nodejs. The research team is actively working towards opensource for further the industrial adoption.
