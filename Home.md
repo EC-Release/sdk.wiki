@@ -1,18 +1,18 @@
 ## What's EC?
 
-EC stands for "Enterprise-Connect", is a professional assembly and a subdivision under the Digital Thread group of GE Digital.
+EC stands for "Enterprise-Connect", is a professional assembly and a de-centralising network-concept funded by GE.
 
 ## What's the EC Agent?
 
-Born in GE Global Research Centre, with `Software-Define-Network` as the design principle, EC Agent is a Four-way three-mode reach-in/out cluster-able software switch, and a powerful network connectivity service/library/tool. The Agent is designed as a network layer in addition to any TCP-based application. [See Agent](https://github.com/Enterprise-connect/sdk/wiki/EC-Agent)
+Born in GE Global Research Centre, with `Software-Define-Network` as the design principle, The Agent is a Four-way three-mode reach-in/out cluster-able software switch. The functional components currently consist of connection utility, a security runtime CLI. and open-source plugins. The Agent is designed as a network layer in addition to any TCP-based application. [See Agent](https://github.com/Enterprise-connect/sdk/wiki/EC-Agent)
 
 ## What's the EC Service? Where to find?
 
-Every EC Agent requires a EC Service to advance the usage experience. E.g. reporting, account managing, digital certificate. [See EC-Service](https://github.com/Enterprise-connect/sdk/wiki/EC-Service)
+The Agent in the traditional modes (client, server, gateway) is employed by a managed service for billing purpose. [See EC-Service](https://github.com/Enterprise-connect/sdk/wiki/EC-Service)
 
 ## Is EC secure?
 
-By default, EC offers several security mechanisms to ensure the data flows securely. Enclosed security options as follows-
+By default, EC offers several security mechanisms to ensure data streams securely. Enclosed security options as follows-
 - Auto-Refresh OAuth2 Token validation.
 - IPv4/IPv6 Whitelist/Blocklist. Whitelist's IETF CIDR compliant.
 - Two-way TLS/SSL Certificate verification.
