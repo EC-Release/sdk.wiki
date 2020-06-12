@@ -4,7 +4,7 @@ EC stands for "Enterprise-Connect", is a professional assembly led by a group of
 
 ## What's the EC Agent?
 
-Born in GE Global Research lab, with `Software-Define-Network` as the design principle, The Agent is a Four-way three-mode reach-in/out cluster-able software switch. The functional components currently consist of connection utility, a cert-based cipher runtime. and open-source plugins. The Agent was designed as a network security layer, which is applicable in TCP-based industrial use cases. [See Agent](https://github.com/Enterprise-connect/sdk/wiki/EC-Agent) Since '16, the agent runtime has been servicing GE industrial business units such as Power, Aviation, Healthcare, and continue service amongst the global customers in many interesting business use cases.
+Born in GE Global Research lab, with `Software-Define-Network` as the design principle, The Agent is a Four-way three-mode reach-in/out cluster-able software switch. The functional components currently consist of connection utility, a cert-based cipher runtime. and open-source plugins. The Agent was designed as a network security layer, which is applicable in TCP-based industrial use cases. [See Agent](https://github.com/Enterprise-connect/sdk/wiki/EC-Agent) Since '16, the agent runtime has been servicing across GE Power, Aviation, Healthcare, and it continues service amongst the global customers in many interesting business use cases.
 
 ## Where to subscribe?
 
