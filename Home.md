@@ -1,6 +1,6 @@
 ## What's EC?
 
-EC stands for "Enterprise-Connect", is a professional assembly led by a group of software developers (ec-research@ge.com) who have common vision of the de-centralisation network, sponsored by General-Electric.
+EC stands for "Enterprise-Connect", is a professional assembly led by a group of software developers (ec-research@ge.com) who have common vision of the de-centralisation network, sponsored by General Electric.
 
 ## What's the EC Agent?
 
