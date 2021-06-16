@@ -14,7 +14,7 @@ The traditional modes (client, server, gateway) in [current production release](
 
 The SDK contains the EC Agent in the form of binaries, distribution packages, libraries. Its examples available currently in Java, Python, and nodejs. The research team is actively working towards opensource for further the industrial adoption.
 
-## Some Feature in highlighted in standalone traditional gateway mode.
+## Features highlights.
 
 - Group validation.
 - Auto-Refresh OAuth2 Token validation.
